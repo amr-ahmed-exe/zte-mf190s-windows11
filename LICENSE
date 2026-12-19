@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This license covers only the scripts and documentation in this repository
-(Install_Drivers.bat, Run_Etisalat_Modem.bat, README.md).
-The ZTE / Etisalat modem software and drivers distributed in the Releases
-archive (App/ and Drivers_x64/) belong to their respective owners and are
-NOT covered by this license.
