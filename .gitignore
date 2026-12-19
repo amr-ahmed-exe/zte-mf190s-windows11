@@ -1,0 +1,13 @@
+# Third-party modem software and drivers: shipped in the Releases zip, not in git
+App/
+Drivers_x64/
+
+# Runtime logs and personal data (IMEI, IMSI, SMS, contacts)
+install_log.txt
+*.log
+log/
+userdata/
+wlan_log.txt
+
+# Release archives
+*.zip
